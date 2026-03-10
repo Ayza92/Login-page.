@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body{
+            background: white;
+        }
+
+        /* Navbar */
+        .navbar{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 40px;
+            background:white;
+            border-bottom:1px solid #ddd;
+        }
+
+        .logo{
+            font-size:22px;
+            font-weight:600;
+            color:black;
+            display:flex;
+            align-items:center;
+            gap:8px;
+        }
+
+        .nav-links{
+            display:flex;
+            gap:20px;
+            align-items:center;
+            font-size:14px;
+        }
+
+        .nav-links a{
+            text-decoration:none;
+            color:#333;
+        }
+
+        .nav-links a:hover{
+            color:#6c4cff;
+        }
+
+        /* Center Card */
+        .container{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:90vh;
+        }
+
+        .card{
+            background:white;
+            padding:40px;
+            width:400px;
+            border-radius:15px;
+            box-shadow:0 0 20px rgba(0,0,0,0.05);
+            text-align:center;
+        }
+
+        .card h2{
+            margin-bottom:25px;
+        }
+
+        .input-group{
+            text-align:left;
+            margin-bottom:20px;
+        }
+
+        .input-group label{
+            font-size:14px;
+            font-weight:500;
+        }
+
+        .input-group input{
+            width:100%;
+            padding:12px;
+            margin-top:5px;
+            border-radius:25px;
+            border:1px solid #ddd;
+            outline:none;
+        }
+
+        .password-box{
+            position:relative;
+        }
+
+        .password-box i{
+            position:absolute;
+            right:15px;
+            top:50%;
+            transform:translateY(-50%);
+            cursor:pointer;
+            color:#888;
+        }
+
+        .forgot{
+            font-size:13px;
+            margin-bottom:20px;
+            display:block;
+            color:#666;
+            text-decoration:none;
+        }
+
+        .btn{
+            width:100%;
+            padding:12px;
+            border:none;
+            border-radius:25px;
+            font-weight:500;
+            cursor:pointer;
+            margin-bottom:15px;
+        }
+
+        .btn-primary{
+            background:linear-gradient(to right,#6c4cff,#8f6cff);
+            color:white;
+        }
+
+        .btn-secondary{
+            background:#eee;
+            color:#333;
+        }
+
+        .divider{
+            margin:10px 0;
+            color:#777;
+        }
+
+        .signup-text{
+            font-size:14px;
+            color:#444;
+        }
+
+        .signup-text a{
+            text-decoration:none;
+            color:#6c4cff;
+            font-weight:500;
+        }
+
+        /* Responsive */
+        @media(max-width:480px){
+            .card{
+                width:90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-user"></i> Resume
+        </div>
+        <div class="nav-links">
+            <a href="#">Welcome</a>
+            <a href="#"><b>Sign-in</b></a>
+            <a href="#">Sign-up</a>
+            <i class="fa-regular fa-moon"></i>
+        </div>
+    </div>
+
+    <!-- Login Card -->
+    <div class="container">
+        <div class="card">
+            <h2>Login</h2>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email">
+            </div>
+
+            <div class="input-group password-box">
+                <label>Password</label>
+                <input type="password" placeholder="Enter password">
+                <i class="fa-regular fa-eye-slash"></i>
+            </div>
+
+            <a href="#" class="forgot">Forgot Password?</a>
+
+            <button class="btn btn-primary">Login</button>
+
+            <div class="divider">or</div>
+
+            <button class="btn btn-secondary">Login with Email Link</button>
+
+            <div class="signup-text">
+                Don't have an account? <a href="#">Sign up</a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
